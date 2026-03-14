@@ -1,0 +1,210 @@
+html, body{
+height:100%;
+}
+
+body{
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+main{
+flex:1;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+color:#333;
+background:white;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+border-bottom:1px solid #eee;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:24px;
+font-weight:bold;
+color:#1e63b5;
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:#444;
+font-weight:600;
+}
+
+nav a:hover{
+color:#1e63b5;
+}
+
+.hero{
+height:520px;
+background:linear-gradient(rgba(0,70,160,.6),rgba(0,70,160,.6)),
+url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05") center/cover;
+display:flex;
+align-items:center;
+padding:0 10%;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.section{
+padding:80px 10%;
+}
+
+h2{
+color:#1e63b5;
+margin-bottom:25px;
+}
+
+.destinos{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+}
+
+.destino{
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+transition:.3s;
+}
+
+.destino:hover{
+transform:translateY(-5px);
+}
+
+.destino img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.destino h3{
+padding:15px;
+text-align:center;
+}
+
+footer{
+background:#1e63b5;
+color:white;
+padding:40px 10%;
+margin-top:80px;
+}
+
+.busca{
+display:flex;
+gap:15px;
+margin-top:20px;
+}
+
+.busca input{
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+.busca button{
+background:#1e63b5;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.servicos{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+margin-top:20px;
+}
+
+.servico{
+background:#f4f7fb;
+padding:25px;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.servico:hover{
+transform:translateY(-5px);
+}
+
+.servico h3{
+margin-bottom:10px;
+color:#1e63b5;
+}
+
+.contato{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+margin-top:20px;
+}
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+form input,
+form textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+form textarea{
+height:120px;
+resize:none;
+}
+
+form button{
+background:#1e63b5;
+color:white;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+form button:hover{
+background:#174a8c;
+}
+
+
+.page-tittle{
+font-size:42px;
+margin-bottom:30px;
+color:#1e63b5;
+}
+
+.srvc {
+    font-size: 22px;
+}
+
+.title2 {
+    font-size: 35px;
+}
